@@ -29,19 +29,3 @@ In this YouTube series, we explain some concepts in details. Each video correspo
     ```
 
 3. Open the notebooks in the `notebooks/` directory and start learning!
-
-## Prerequisites
-
-- Basic Python knowledge
-- Familiarity with data structures and JSON
-- Elasticsearch installed locally or access to a remote instance, watch this [video](https://www.youtube.com/watch?v=U3EUBGMVWZ4) to install Elasticsearch locally.
-
-## Contributing
-
-We welcome contributions! If you find any issues or have suggestions for improvements, please open an issue or submit a pull request.
-
-## Contact
-
-For any questions or feedback, please reach out to [simad3647@gmail.com](mailto:simad3647@gmail.com) or leave a comment on the YouTube videos.
-
-Happy learning, and enjoy your journey into Elasticsearch with Python!
